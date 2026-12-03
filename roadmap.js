@@ -2,7 +2,7 @@
  * Planned is an editorial default from Layout.png, not a release confirmation.
  * Leave discordUrl empty to hide the invitation until a real invite is available. */
 const ROADMAP = {
-  title: 'V1 Improvements', updated: '2026-12-02', discordUrl: '', initialMilestone: 'tutorial',
+  title: 'V1 Improvements', updated: '2026-12-02', discordUrl: 'https://discord.gg/82A5VxfG6V', initialMilestone: 'tutorial',
   categories: {
     combat: { label: 'Combat', color: '#617b54', icon: 'swords' },
     progression: { label: 'Progression', color: '#80568e', icon: 'ranks' },
