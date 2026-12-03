@@ -20,7 +20,7 @@ The five original ability sprites are stored in `assets/` and mapped by each eff
 
 Number circles reflect each milestone's `status`: `Planned` is black, `In Progress` is blue, and `Completed` is green. Capitalization is ignored for coloring. The red ring indicates selection independently of status. Status is also included in each button's accessible name and tooltip. Changing the status in `ROADMAP` and refreshing the page updates the color; the trail fills green through the last consecutively completed milestone from the start, then blue through the last In Progress milestone. With no In Progress milestone, only the completed prefix is filled. The fill stops at the number center, independently of selection, and adapts to expanded mobile details. Planned gaps before the last In Progress milestone are included in the blue path; this assumes sequential development.
 
-Desktop shows milestones 1–4 left to right, then 5–8 right to left. At 760px and below, milestones form a sequential vertical list with details immediately after the selected button. New Passives is selected initially.
+Desktop shows milestones 1–4 left to right, then 5–8 right to left. At 760px and below, milestones form a sequential vertical list with details immediately after the selected button. Tutorial is selected initially.
 
 Tab focuses each milestone; Enter or Space selects it. Arrow keys move focus through the sequence, and Home/End focus the first/last milestone. Selection has a visible red ring and an accessible announcement.
 
@@ -31,5 +31,5 @@ For GitHub Pages, publish the repository root using the desired branch. All asse
 - Clicked all eight milestones at 1440px and 390px; verified matching panel headings and selected states.
 - Activated all eight by keyboard at both widths; checked arrow keys and Home/End.
 - Verified the mobile panel belongs to the selected item, only one item is expanded, and no horizontal overflow occurs at 390px.
-- Verified initial New Passives selection, hidden unconfigured Discord link, and no browser console errors.
+- Originally verified initial New Passives selection (the default is now Tutorial), hidden unconfigured Discord link, and no browser console errors.
 - `node --check roadmap.js` and `git diff --check`.
