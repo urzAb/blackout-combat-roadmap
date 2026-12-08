@@ -13,8 +13,8 @@ const ROADMAP = {
     milestones: [
         { id: 'tutorial', title: 'Tutorial', category: 'combat', status: 'Completed', effects: [{ title: 'Learn the essentials', description: 'Learn attacks, dashes and abilities.' }] },
         { id: 'game-volume', title: 'Game Volume', category: 'progression', status: 'Completed', effects: [{ title: 'Game volume', description: 'Music, SFX and Ambient volume' }] },
-        { id: 'parry', title: 'Parry', category: 'mechanic', status: 'In Progress', effects: [{ title: 'Time your defense', description: 'Time your defense against an incoming hit.' }] },
-        { id: 'launch', title: 'Launch Enemies', category: 'mechanic', status: 'Planned', effects: [{ title: 'Take the fight airborne', description: 'Attacks and abilities can launch enemies in any direction. Airborne enemies cannot fight back; follow-up hits keep them aloft briefly.' }] },
+        { id: 'parry', title: 'Parry', category: 'mechanic', status: 'Completed', effects: [{ title: 'Time your defense', description: 'Time your defense against an incoming hit.' }] },
+        { id: 'launch', title: 'Launch Enemies', category: 'mechanic', status: 'In Progress', effects: [{ title: 'Take the fight airborne', description: 'Attacks and abilities can launch enemies in any direction. Airborne enemies cannot fight back; follow-up hits keep them aloft briefly.' }] },
         { id: 'luck', title: 'Luck', category: 'status', status: 'Planned', effects: [{ title: 'Higher-tier enchantments', description: 'Increases the chance of higher-tier enchantments.' }, { title: 'Clearer stat descriptions', description: 'Updated stat enchantment descriptions.' }] },
         { id: 'combo-ranks', title: 'Combo Ranks', category: 'progression', status: 'Planned', effects: [{ title: 'Make every hit count', description: 'Hit counter and combo ranks: D, C, B, A, S.' }] },
         {
