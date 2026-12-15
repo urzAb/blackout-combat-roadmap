@@ -14,9 +14,9 @@ const ROADMAP = {
         { id: 'tutorial', title: 'Tutorial', category: 'combat', status: 'Completed', effects: [{ title: 'Learn the essentials', description: 'Learn attacks, dashes and abilities.' }] },
         { id: 'game-volume', title: 'Game Volume', category: 'progression', status: 'Completed', effects: [{ title: 'Game volume', description: 'Music, SFX and Ambient volume' }] },
         { id: 'parry', title: 'Parry', category: 'mechanic', status: 'Completed', effects: [{ title: 'Time your defense', description: 'Time your defense against an incoming hit.' }] },
-        { id: 'launch', title: 'Launch Enemies', category: 'mechanic', status: 'In Progress', effects: [{ title: 'Take the fight airborne', description: 'Attacks and abilities can launch enemies in any direction. Airborne enemies cannot fight back; follow-up hits keep them aloft briefly.' }] },
-        { id: 'luck', title: 'Luck', category: 'status', status: 'Planned', effects: [{ title: 'Higher-tier enchantments', description: 'Increases the chance of higher-tier enchantments.' }, { title: 'Clearer stat descriptions', description: 'Updated stat enchantment descriptions.' }] },
-        { id: 'combo-ranks', title: 'Combo Ranks', category: 'progression', status: 'Planned', effects: [{ title: 'Make every hit count', description: 'Hit counter and combo ranks: D, C, B, A, S.' }] },
+        { id: 'launch', title: 'Launch Enemies', category: 'mechanic', status: 'Canceled', effects: [{ title: 'Take the fight airborne', description: 'Attacks and abilities can launch enemies in any direction. Airborne enemies cannot fight back; follow-up hits keep them aloft briefly.' }] },
+        { id: 'luck', title: 'Luck', category: 'status', status: 'Completed', effects: [{ title: 'Higher-tier enchantments', description: 'Increases the chance of higher-tier enchantments.' }, { title: 'Clearer stat descriptions', description: 'Updated stat enchantment descriptions.' }] },
+        { id: 'combo-ranks', title: 'Combo Ranks', category: 'progression', status: 'In Progress', effects: [{ title: 'Make every hit count', description: 'Hit counter and combo ranks: D, C, B, A, S.' }] },
         {
             id: 'new-passives', title: 'New Passives', category: 'enchantments', status: 'Planned', effects: [
                 { title: 'Combo Lightning', image: 'assets/combo-lightning.png', type: 'Passive', description: 'Hit the same target three times with attacks or abilities to call down lightning for magic damage. 15s cooldown.' },
@@ -66,7 +66,7 @@ function milestonePosition(index) {
 }
 ROADMAP.milestones.forEach((milestone, index) => {
     const item = el('li', 'milestone'); item.dataset.id = milestone.id;
-    item.dataset.state = milestone.status.trim().toLowerCase().replace(/\s+/g, '-');
+    item.dataset.state = statusKey(milestone.status);
     const position = milestonePosition(index);
     item.style.setProperty('--column', position.column);
     item.style.setProperty('--row', position.row);
@@ -85,8 +85,10 @@ ROADMAP.milestones.forEach((milestone, index) => {
     }); item.append(button); list.append(item);
 });
 function placeDetails() { const parent = mobile.matches ? [...list.children].find(item => item.dataset.id === selectedId) : document.querySelector('#desktop-details'); parent.append(details); }
+function statusKey(status) { return status.trim().toLowerCase().replace(/\s+/g, '-'); }
 function selectMilestone(id, announce = false) {
     const milestone = ROADMAP.milestones.find(item => item.id === id) || ROADMAP.milestones[0]; selectedId = milestone.id;
+    details.dataset.state = statusKey(milestone.status);
     for (const item of list.children) { const selected = item.dataset.id === selectedId; item.classList.toggle('selected', selected); item.querySelector('button').setAttribute('aria-expanded', String(selected)); }
     details.replaceChildren(); details.append(el('p', 'eyebrow', ROADMAP.categories[milestone.category].label));
     const heading = el('h2', '', milestone.title); heading.id = 'detail-title'; details.append(heading, el('span', 'status', milestone.status));

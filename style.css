@@ -31,6 +31,16 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,.47fr);gap:35
 }
 .milestone[data-state="completed"] .number::before { border-color: #386a42; }
 .milestone[data-state="completed"] .milestone-button:hover .number { background: #487d50; }
+.milestone[data-state="canceled"] .number {
+  background: #a13229;
+  box-shadow: inset 2px -2px 0 #cb7769, inset -3px 2px 0 #b94b3d;
+}
+.milestone[data-state="canceled"] .number::before { border-color: #a13229; }
+.milestone[data-state="canceled"] .milestone-button:hover .number { background: #b63e31; }
+#details[data-state="canceled"] {
+  border-color: #a13229;
+  box-shadow: 2px 1px 0 -1px #a13229, -2px -1px 0 -1px #a13229;
+}
 .legend { flex-wrap: wrap; }
 .legend li { white-space: nowrap; }
 .effect-art { width: 72px; padding-top: 0; }
