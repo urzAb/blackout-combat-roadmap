@@ -16,9 +16,9 @@ const ROADMAP = {
         { id: 'parry', title: 'Parry', category: 'mechanic', status: 'Completed', effects: [{ title: 'Time your defense', description: 'Time your defense against an incoming hit.' }] },
         { id: 'launch', title: 'Launch Enemies', category: 'mechanic', status: 'Canceled', effects: [{ title: 'Take the fight airborne', description: 'Attacks and abilities can launch enemies in any direction. Airborne enemies cannot fight back; follow-up hits keep them aloft briefly.' }] },
         { id: 'luck', title: 'Luck', category: 'status', status: 'Completed', effects: [{ title: 'Higher-tier enchantments', description: 'Increases the chance of higher-tier enchantments.' }, { title: 'Clearer stat descriptions', description: 'Updated stat enchantment descriptions.' }] },
-        { id: 'combo-ranks', title: 'Combo Ranks', category: 'progression', status: 'In Progress', effects: [{ title: 'Make every hit count', description: 'Hit counter and combo ranks: D, C, B, A, S.' }] },
+        { id: 'combo-ranks', title: 'Combo Ranks', category: 'progression', status: 'Completed', effects: [{ title: 'Make every hit count', description: 'Hit counter and combo ranks: D, C, B, A, S.' }] },
         {
-            id: 'new-passives', title: 'New Passives', category: 'enchantments', status: 'Planned', effects: [
+            id: 'new-passives', title: 'New Passives', category: 'enchantments', status: 'In Progress', effects: [
                 { title: 'Combo Lightning', image: 'assets/combo-lightning.png', type: 'Passive', description: 'Hit the same target three times with attacks or abilities to call down lightning for magic damage. 15s cooldown.' },
                 { title: 'Golden Flourish', image: 'assets/golden-flourish.png', type: 'Passive', description: 'Reach S rank to gain gold. 10s cooldown.' },
                 { title: 'Perfect Riposte', image: 'assets/perfect-riposte.png', type: 'Passive', description: 'Your next attack after a successful parry is a guaranteed critical strike.' }
