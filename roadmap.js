@@ -18,13 +18,13 @@ const ROADMAP = {
         { id: 'luck', title: 'Luck', category: 'status', status: 'Completed', effects: [{ title: 'Higher-tier enchantments', description: 'Increases the chance of higher-tier enchantments.' }, { title: 'Clearer stat descriptions', description: 'Updated stat enchantment descriptions.' }] },
         { id: 'combo-ranks', title: 'Combo Ranks', category: 'progression', status: 'Completed', effects: [{ title: 'Make every hit count', description: 'Hit counter and combo ranks: D, C, B, A, S.' }] },
         {
-            id: 'new-passives', title: 'New Passives', category: 'enchantments', status: 'In Progress', effects: [
+            id: 'new-passives', title: 'New Passives', category: 'enchantments', status: 'Completed', effects: [
                 { title: 'Combo Lightning', image: 'assets/combo-lightning.png', type: 'Passive', description: 'Hit the same target three times with attacks or abilities to call down lightning for magic damage. 15s cooldown.' },
                 { title: 'Golden Flourish', image: 'assets/golden-flourish.png', type: 'Passive', description: 'Reach S rank to gain gold. 10s cooldown.' },
-                { title: 'Perfect Riposte', image: 'assets/perfect-riposte.png', type: 'Passive', description: 'Your next attack after a successful parry is a guaranteed critical strike.' }
+                { title: 'Perfect Riposte', image: 'assets/perfect-riposte.png', type: 'Passive', description: 'Your next attack after a successful parry is a guaranteed critical strike. If the attack would already deal critical damage, half of the damage is converted into true damage.' }
             ]
         },
-        { id: 'earthbender', title: 'Earthbender', category: 'enchantments', status: 'Planned', effects: [{ title: 'Earthbender', image: 'assets/earthbender.png', type: 'Active', description: 'Raise a boulder for physical damage. Strike it to launch it forward, dealing physical damage to every target in its path.' }] },
+        { id: 'earthbender', title: 'Earthbender', category: 'enchantments', status: 'In Progress', effects: [{ title: 'Earthbender', image: 'assets/earthbender.png', type: 'Active', description: 'Raise a boulder for physical damage. Strike it to launch it forward, dealing physical damage to every target in its path.' }] },
         { id: 'wildfire-rhythm', title: 'Wildfire Rhythm', category: 'enchantments', status: 'Planned', effects: [{ title: 'Wildfire Rhythm', image: 'assets/wildfire-rhythm.png', type: 'Legendary Fireball Blessing', description: 'Cast one extra Fireball, plus one more for every 20 bonus Attack Speed.' }] }
     ]
 };
