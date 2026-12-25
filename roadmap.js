@@ -24,8 +24,8 @@ const ROADMAP = {
                 { title: 'Perfect Riposte', image: 'assets/perfect-riposte.png', type: 'Passive', description: 'Your next attack after a successful parry is a guaranteed critical strike. If the attack would already deal critical damage, half of the damage is converted into true damage.' }
             ]
         },
-        { id: 'earthbender', title: 'Earthbender', category: 'enchantments', status: 'In Progress', effects: [{ title: 'Earthbender', image: 'assets/earthbender.png', type: 'Active', description: 'Raise a boulder for physical damage. Strike it to launch it forward, dealing physical damage to every target in its path.' }] },
-        { id: 'wildfire-rhythm', title: 'Wildfire Rhythm', category: 'enchantments', status: 'Planned', effects: [{ title: 'Wildfire Rhythm', image: 'assets/wildfire-rhythm.png', type: 'Legendary Fireball Blessing', description: 'Cast one extra Fireball, plus one more for every 20 bonus Attack Speed.' }] }
+        { id: 'earthbender', title: 'Earthbender', category: 'enchantments', status: 'Completed', effects: [{ title: 'Earthbender', image: 'assets/earthbender.png', type: 'Active', description: 'Raise a boulder for physical damage. Strike it to launch it forward, dealing physical damage to every target in its path.' }] },
+        { id: 'wildfire-rhythm', title: 'Wildfire Rhythm', category: 'enchantments', status: 'In Progress', effects: [{ title: 'Wildfire Rhythm', image: 'assets/wildfire-rhythm.png', type: 'Legendary Fireball Blessing', description: 'Cast one extra Fireball, plus one more for every 20 bonus Attack Speed.' }] }
     ]
 };
 // Presentation only below this line.
